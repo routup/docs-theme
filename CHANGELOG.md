@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/routup/docs-theme/compare/v0.1.2...v0.1.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump the minorandpatch group with 2 updates ([#9](https://github.com/routup/docs-theme/issues/9)) ([019d38e](https://github.com/routup/docs-theme/commit/019d38eea1629f601965e0cc63e0c252032bd48a))
+
 ## [0.1.2](https://github.com/routup/docs-theme/compare/v0.1.1...v0.1.2) (2026-11-17)
 
 
